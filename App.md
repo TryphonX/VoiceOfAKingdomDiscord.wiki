@@ -3,11 +3,18 @@ throughout the application.
 
 #### Table of Contents
 * [Properties](#properties)
-  * Client
-  * GameMgr
+  * [Client](#client)
+  * [GameMgr](#gamemgr)
 
 # Properties
-### [Discord.WebSocketClient](https://discord.foxbot.me/docs/api/Discord.WebSocket.DiscordSocketClient.html) Client
+## Client
+```csharp
+public static DiscordSocketClient Client { get; private set; }
+```
+Type: [Discord.WebSocketClient](https://discord.foxbot.me/docs/api/Discord.WebSocket.DiscordSocketClient.html)
 ___
-### [GameManager](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.GameManager) GameMgr
-___
+## GameMgr
+```csharp
+public static GameManager GameMgr { get; private set; }
+```
+Type: [GameManager](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.GameManager)
