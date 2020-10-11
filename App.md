@@ -2,7 +2,7 @@ The main class of the application. Contains properties used
 throughout the application.
 
 #### Table of Contents
-* [Properties](#properties)
+* [**Properties**](#properties)
   * [Client](#client)
   * [GameMgr](#gamemgr)
 
@@ -11,7 +11,7 @@ throughout the application.
 ```csharp
 public static DiscordSocketClient Client { get; private set; }
 ```
-Type: [Discord.WebSocketClient](https://discord.foxbot.me/docs/api/Discord.WebSocket.DiscordSocketClient.html)
+Type: [Discord.WebSocket.WebSocketClient](https://discord.foxbot.me/docs/api/Discord.WebSocket.DiscordSocketClient.html)
 ___
 ## GameMgr
 ```csharp

@@ -1,13 +1,13 @@
 The class all commands inherit for consistency.
 
 #### Table of Contents
-* [Properties](#properties)
+* [**Properties**](#properties)
   * [Name](#name)
   * [Abbreviations](#abbreviations)
   * [RequiredPermission](#requiredpermission)
   * [Description](#description)
   * [Parameters](#parameters)
-* [Methods](#methods)
+* [**Methods**](#methods)
   * [Run(CommandHandler)](#runcommandhandler)
 
 # Properties
@@ -50,6 +50,7 @@ and the value is its description. Used for the help command.
 public Dictionary<string, string> Parameters { get; protected set; }
 ```
 Type: System.Collection.Generic.Dictionary<TKey, TValue>
+
 <br><br><br>
 
 # Methods
@@ -59,3 +60,6 @@ Executes the command.
 public virtual void Run(CommandHandler cmdHandler)
 ```
 Type: void
+|  Parameter    |   Description     |
+|:-------------:|:-----------------|
+| cmdHandler    | The [CommandHandler](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.CommandHandler) calling this command. |
