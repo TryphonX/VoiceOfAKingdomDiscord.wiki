@@ -38,7 +38,7 @@ Type: List<[Command](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Mod
 
 # Methods
 ## Run([CommandHandler](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.CommandHandler))
+Executes the command.
 ```csharp
 public void Run(CommandHandler cmdHandler)
 ```
-Executes the command.
