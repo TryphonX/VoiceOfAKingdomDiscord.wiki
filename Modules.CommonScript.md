@@ -1,5 +1,3 @@
-The class used to handle the commands of the bot.
-
 #### Table of Contents
 * [**Properties**](#properties)
 	* [UnicodeAccept](#unicodeaccept)

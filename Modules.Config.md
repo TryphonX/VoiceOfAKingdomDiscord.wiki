@@ -1,4 +1,4 @@
-The class used to handle the commands of the bot.
+The class that stores the
 
 #### Table of Contents
 * [**Properties**](#properties)
