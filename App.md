@@ -17,4 +17,4 @@ ___
 ```csharp
 public static GameManager GameMgr { get; private set; }
 ```
-Type: [GameManager](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.GameManager)
+Type: [Modules.GameManager](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.GameManager)
