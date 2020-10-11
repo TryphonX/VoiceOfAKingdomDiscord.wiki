@@ -38,5 +38,5 @@ The parameters of the command. The key is the name of the parameter
 and the value is its description. Used for the help command.
 
 ## Methods
-#### `void` Run()
+#### `void` Run([CommandHandler](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.CommandHandler) cmdHandler)
 Executes the command.
