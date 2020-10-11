@@ -1,12 +1,13 @@
-# Class App
 The main class of the application. Contains properties used
 throughout the application.
 
-##### Table of Contents
+#### Table of Contents
 * [Properties](#properties)
+  * Client
+  * GameMgr
 
-## Properties
-#### [Discord.WebSocketClient](https://discord.foxbot.me/docs/api/Discord.WebSocket.DiscordSocketClient.html) Client
+# Properties
+### [Discord.WebSocketClient](https://discord.foxbot.me/docs/api/Discord.WebSocket.DiscordSocketClient.html) Client
 ___
-#### GameManager GameMgr
+### GameManager GameMgr
 ___
