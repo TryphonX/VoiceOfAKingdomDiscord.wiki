@@ -9,5 +9,5 @@ throughout the application.
 # Properties
 ### [Discord.WebSocketClient](https://discord.foxbot.me/docs/api/Discord.WebSocket.DiscordSocketClient.html) Client
 ___
-### GameManager GameMgr
+### [GameManager](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.GameManager) GameMgr
 ___
