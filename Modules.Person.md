@@ -48,7 +48,7 @@ Returns the General (military requests person).
 ```csharp
 public static Person General { get; }
 ```
-Type: Modules.Person
+Type: [Modules.Person](./Modules.Person)
 
 ___
 ## Folk
@@ -56,7 +56,7 @@ Returns a Folk (folk requests person).
 ```csharp
 public static Person Folk { get; }
 ```
-Type: Modules.Person
+Type: [Modules.Person](./Modules.Person)
 
 ___
 ## Noble
@@ -64,7 +64,7 @@ Returns the Noble (noble requests person).
 ```csharp
 public static Person Noble { get; }
 ```
-Type: Modules.Person
+Type: [Modules.Person](./Modules.Person)
 
 <br><br><br>
 
@@ -74,4 +74,4 @@ Parses a string to a person object.
 ```csharp
 public static Person Parse(string type)
 ```
-Type: Modules.Person
+Type: [Modules.Person](./Modules.Person)

@@ -2,7 +2,7 @@ The class that has all the information about the requests in the game.
 
 #### Table of Contents
 * [**Constructors**](#constructors)
-	* [Request(string, Modules.Person, Game.KingdomStatsClass, Game.KingdomStatsClass, Game.PersonalStatsClass, Game.PersonalStatsClass)](#requeststring-modulesperson-gamekingdomstatsclass-gamekingdomstatsclass-gamepersonalstatsclass-gamepersonalstatsclass)
+	* [Request(string, Modules.Person, Game.KingdomStatsClass, Game.KingdomStatsClass, Game.PersonalStatsClass, Game.PersonalStatsClass)](#requeststring-person-kingdomstatsclass-kingdomstatsclass-personalstatsclass-personalstatsclass)
 * [**Properties**](#properties)
 	* [Question](#question)
 	* [Person](#person)
@@ -14,7 +14,7 @@ The class that has all the information about the requests in the game.
 	* [ResponseOnRejected](#responseonrejected)
 
 # Constructors
-## Request(string, Modules.Person, Game.KingdomStatsClass, Game.KingdomStatsClass, Game.PersonalStatsClass, Game.PersonalStatsClass)
+## Request(string, Person, KingdomStatsClass, KingdomStatsClass, PersonalStatsClass, PersonalStatsClass)
 ```csharp
 public Request(string question, Person person,
             Game.KingdomStatsClass kingdomStatsOnAccept,
@@ -27,10 +27,10 @@ public Request(string question, Person person,
 | Parameter				| Description													|
 |:---------:			|:-----------													|
 | question				| The question the player sees when they receive the request.	|
-| kingdomStatsOnAccept	| The [Game.KingdomStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.KingdomStatsClass) to be incremented if the request is accepted.		|
-| personalStatsOnAccept	| The [Game.PersonalStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.PersonalStatsClass) to be incremented if the request is accepted.		|
-| kingdomStatsOnReject	| The [Game.KingdomStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.KingdomStatsClass) to be incremented if the request is rejected.	|
-| personalStatsOnReject	| The [Game.PersonalStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.PersonalStatsClass) to be incremented if the request is rejected.	|
+| kingdomStatsOnAccept	| The [KingdomStatsClass](./Modules.Game.KingdomStatsClass) to be incremented if the request is accepted.		|
+| personalStatsOnAccept	| The [PersonalStatsClass](./Modules.Game.PersonalStatsClass) to be incremented if the request is accepted.		|
+| kingdomStatsOnReject	| The [KingdomStatsClass](./Modules.Game.KingdomStatsClass) to be incremented if the request is rejected.	|
+| personalStatsOnReject	| The [PersonalStatsClass](./Modules.Game.PersonalStatsClass) to be incremented if the request is rejected.	|
 | responseOnAccepted	| The response the player sees when they accept the request.	|
 | responseOnRejected	| The response the player sees when they reject the request.	|
 <br><br><br>
@@ -45,43 +45,43 @@ Type: System.String
 
 ___
 ## Person
-Returns the [Modules.Person](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.Person) making the request.
+Returns the []Person](./Modules.Person) making the request.
 ```csharp
 public Person Person { get; }
 ```
-Type: [Modules.Person](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.Person)
+Type: [Modules.Person](./Modules.Person)
 
 ___
 ## KingdomStatsOnAccept
-The [Game.KingdomStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.KingdomStatsClass) to be incremented if the request is accepted.
+The [KingdomStatsClass](./Modules.Game.KingdomStatsClass) to be incremented if the request is accepted.
 ```csharp
 public KingdomStatsClass KingdomStatsOnAccept { get; }
 ```
-Type: [Game.KingdomStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.KingdomStatsClass)
+Type: [Modules.Game.KingdomStatsClass](./Modules.Game.KingdomStatsClass)
 
 ___
 ## KingdomStatsOnReject
-The [Game.KingdomStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.KingdomStatsClass) to be incremented if the request is rejected.
+The [KingdomStatsClass](./Modules.Game.KingdomStatsClass) to be incremented if the request is rejected.
 ```csharp
 public KingdomStatsClass KingdomStatsOnReject { get; }
 ```
-Type: [Game.KingdomStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.KingdomStatsClass)
+Type: [Modules.Game.KingdomStatsClass](./Modules.Game.KingdomStatsClass)
 
 ___
 ## PersonalStatsOnAccept
-The [Game.PersonalStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.PersonalStatsClass) to be incremented if the request is accepted.
+The [PersonalStatsClass](./Modules.Game.PersonalStatsClass) to be incremented if the request is accepted.
 ```csharp
 public PersonalStatsClass PersonalStatsAccept { get; }
 ```
-Type: [Game.PersonalStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.PersonalStatsClass)
+Type: [Modules.Game.PersonalStatsClass](./Modules.Game.PersonalStatsClass)
 
 ___
 ## PersonalStatsOnReject
-The [Game.PersonalStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.PersonalStatsClass) to be incremented if the request is rejected.
+The [PersonalStatsClass](./Modules.Game.PersonalStatsClass) to be incremented if the request is rejected.
 ```csharp
 public PersonalStatsClass PersonalStatsReject { get; }
 ```
-Type: [Game.PersonalStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Game.PersonalStatsClass)
+Type: [Modules.Game.PersonalStatsClass](./Modules.Game.PersonalStatsClass)
 
 ___
 ## ResponseOnAccepted

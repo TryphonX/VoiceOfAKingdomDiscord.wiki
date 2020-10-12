@@ -1,4 +1,4 @@
-The class that handles all of the [Client](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/App#client) events.
+The class that handles all of the [Client](./App#client) events.
 
 #### Table of Contents
 * [**Methods**](#methods)
@@ -6,7 +6,7 @@ The class that handles all of the [Client](https://github.com/TryphonX/VoiceOfAK
 
 # Methods
 ## SetEventTasks()
-Adds the tasks to be executed to each event of the [App.Client](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/App#client).
+Adds the tasks to be executed to each event of the [App.Client](./App#client).
 ```csharp
 public static void SetEventTasks()
 ```

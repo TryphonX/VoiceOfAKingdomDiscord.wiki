@@ -1,6 +1,6 @@
 #### Table of Contents
 * [**Constructors**](#constructors)
-	* [Game(ulong, CommandHandler)](#gameulong-commandhandler)
+	* [Modules.Game(ulong, CommandHandler)](#gameulong-commandhandler)
 * [**Properties**](#properties)
 	* [PlayerID](#playerid)
 	* [ChannelID](#channelid)
@@ -19,7 +19,7 @@ public Game(ulong userID, CommandHandler cmdHandler)
 |  Parameter	|   Description     |
 |:-------------:|:------------------|
 | userID		| The id of the player starting the game. |
-| cmdHandler	| The [CommandHandler](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.CommandHandler) that was used when calling the start command.|
+| cmdHandler	| The [CommandHandler](./Modules.CommandHandler) that was used when calling the start command.|
 
 <br><br><br>
 
@@ -62,7 +62,7 @@ The stats of the kingdom.
 ```csharp
 public KingdomStatsClass KingdomStats { get; set; }
 ```
-Type: [Game.KingdomStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.Game.KingdomStatsClass)
+Type: [Modules.Game.KingdomStatsClass](./Modules.Game.KingdomStatsClass)
 
 ___
 ## PersonalStats
@@ -70,7 +70,7 @@ The player's personal stats.
 ```csharp
 public PersonalStatsClass PersonalStats { get; set; }
 ```
-Type: [Game.PersonalStatsClass](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.Game.PersonalStatsClass)
+Type: [Modules.Game.PersonalStatsClass](./Modules.Game.PersonalStatsClass)
 
 ___
 ## CurrentRequest
@@ -78,7 +78,7 @@ The active request of the game.
 ```csharp
 public Request CurrentRequest { get; set; }
 ```
-Type: [Request](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Request)
+Type: [Request](./Request)
 
 ___
 ## IsDead

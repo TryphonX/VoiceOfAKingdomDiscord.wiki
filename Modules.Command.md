@@ -24,7 +24,7 @@ A list of abbreviations which will trigger the command.
 ```csharp
 public List<string> Abbreviations { get; protected set; } = new List<string>();
 ```
-Type: System.Collections.Generic.List\<T>
+Type: System.Collections.Generic.List\<string>
 ___
 
 ##  RequiredPermission
@@ -32,7 +32,7 @@ The permission needed to use this command.
 ```csharp
 public Permission RequiredPermission { get; protected set; }
 ```
-Type: [Modules.Permission](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.Permission)
+Type: [Modules.Permission](./Modules.Permission)
 ___
 
 ## Description
@@ -49,12 +49,12 @@ and the value is its description. Used for the help command.
 ```csharp
 public Dictionary<string, string> Parameters { get; protected set; }
 ```
-Type: System.Collection.Generic.Dictionary<TKey, TValue>
+Type: System.Collection.Generic.Dictionary<string, string>
 
 <br><br><br>
 
 # Methods
-## Run([CommandHandler](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.CommandHandler))
+## Run([CommandHandler](./Modules.CommandHandler))
 Executes the command.
 ```csharp
 public virtual void Run(CommandHandler cmdHandler)
@@ -62,4 +62,4 @@ public virtual void Run(CommandHandler cmdHandler)
 Type: void
 |  Parameter    |   Description     |
 |:-------------:|:-----------------|
-| cmdHandler    | The [CommandHandler](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.CommandHandler) calling this command. |
+| cmdHandler    | The [CommandHandler](./Modules.CommandHandler) calling this command. |

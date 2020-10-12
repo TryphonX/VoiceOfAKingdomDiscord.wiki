@@ -91,4 +91,4 @@ Adds up two KingdomStatsClass instances' stats.
 ```csharp
 public static KingdomStatsClass operator +(KingdomStatsClass kingdomStats, KingdomStatsClass incKingdomStats)
 ```
-Type: Game.KingdomStatsClass
+Type: [Game.KingdomStatsClass](./Modules.Game.KingdomStatsClass)

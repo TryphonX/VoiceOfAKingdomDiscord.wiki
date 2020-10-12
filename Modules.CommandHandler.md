@@ -33,7 +33,7 @@ A list of all the commands of the bot.
 public static List<Command> Commands { get; }
 ```
 
-Type: List<[Command](https://github.com/TryphonX/VoiceOfAKingdomDiscord/wiki/Modules.Command)>
+Type: List<[Modules.Command](./Modules.Command)>
 
 <br><br><br>
 
