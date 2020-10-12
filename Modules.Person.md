@@ -65,3 +65,13 @@ Returns the Noble (noble requests person).
 public static Person Noble { get; }
 ```
 Type: Modules.Person
+
+<br><br><br>
+
+# Methods
+## Parse(string)
+Parses a string to a person object.
+```csharp
+public static Person Parse(string type)
+```
+Type: Modules.Person
