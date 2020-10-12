@@ -1,0 +1,13 @@
+## Table of Contents
+* [Command](./Modules.Command)
+* [CommandHandler](./Modules.CommandHandler)
+* [CommonScript](./Modules.CommonScript)
+* [Config](./Modules.Config)
+* [CustomEmbed](./Modules.CustomEmbed)
+* [DiscordEventHandler](./Modules.DiscordEventHandler)
+* [Game](./Modules.Game)
+	* [KingdomStatsClass](./Modules.Game.KingdomStatsClass)
+	* [PersonalStatsClass](./Modules.Game.PersonalStatsClass)
+* [GameManager](./Modules.GameManager)
+* [Person](./Modules.Person)
+* [Request](./Modules.Request)
