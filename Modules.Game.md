@@ -1,6 +1,6 @@
 #### Table of Contents
 * [**Constructors**](#constructors)
-	* [Modules.Game(ulong, CommandHandler)](#gameulong-commandhandler)
+	* [Game(ulong, CommandHandler)](#gameulong-commandhandler)
 * [**Properties**](#properties)
 	* [PlayerID](#playerid)
 	* [ChannelID](#channelid)

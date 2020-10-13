@@ -8,7 +8,7 @@
 * [**Methods**](#methods)
 	* [IncValues(short, short)](#incvaluesshort-short)
 * [**Overloads**](#overloads)
-	* [Operator +](#operator+)
+	* [operator +](#operator+)
 
 # Constructors
 ## PersonalStatsClass()
@@ -23,12 +23,17 @@ Creates a PersonalStatsClass instance with specific values.
 ```csharp
 public PersonalStatsClass(short happiness = 0, short charisma = 0)
 ```
+| Parameter	| Description					|
+|:---------:|:--------------				|
+| happiness	| The player's happiness.		|
+| charisma	| The player's charisma skill.	|
 
 <br><br><br>
 
 # Properties
 ## Happiness
 The player's happiness.
+> Note: This property has a range from 0 to 100.
 ```csharp
 [Range(0, 100)]
 public short Happiness { get; set; }
@@ -38,6 +43,7 @@ Type: System.short
 ___
 ## Charisma
 The player's charisma skill.
+> Note: This property has a range from 0 to 100.
 ```csharp
 [Range(0, 100)]
 public short Charisma { get; set; }
@@ -53,11 +59,15 @@ Increments the values of its instance accordingly.
 public void IncValues(short incHappiness = 0, short incCharisma = 0)
 ```
 Type: void
+| Parameter		| Description						|
+|:---------:	|:--------------					|
+| incHappiness	| The happiness to be added.		|
+| incCharisma	| The charisma skill to be added.	|
 
 <br><br><br>
 
 # Overloads
-## Operator +
+## operator +
 Adds up two PersonalStatsClass instances' stats. 
 ```csharp
 public static PersonalStatsClass operator +(PersonalStatsClass personalStats, PersonalStatsClass incPersonalStats)

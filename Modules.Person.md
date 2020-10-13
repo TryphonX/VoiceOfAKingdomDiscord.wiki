@@ -75,3 +75,6 @@ Parses a string to a person object.
 public static Person Parse(string type)
 ```
 Type: [Modules.Person](./Modules.Person)
+| Parameter	| Description												|
+|:---------:|:--------------											|
+| type		| The string to be parsed into a [Person](./Modules.Person).|
