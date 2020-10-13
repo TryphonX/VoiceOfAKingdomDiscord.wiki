@@ -7,7 +7,7 @@ The class that manages all the games and their actions.
 	* [CustomRequests](#customrequests)
 	* [HasCustomRequests](#hascustomrequests)
 * [**Methods**](#methods)
-	* [ReloadRequests()](#reloadrequests)
+	* [ReloadRequests(bool)](#reloadrequestsbool)
 	* [HasGame(ulong)](#hasgameulong)
 	* [TryGetGame(ulong, out Game)](#trygetgameulong-outgame)
 	* [SendEndGameMsg(Game)](#sendendgamemsggame)
@@ -28,7 +28,7 @@ ___
 ## DefaultRequests
 The list of all default requests.
 ```csharp
-public List<Request> DefaultRequests { get; private set; }
+public List<Request> DefaultRequests { get; }
 ```
 Type: System.Collection.Generic.List<[Modules.Request](./Modules.Request)>
 
@@ -36,7 +36,7 @@ ___
 ## CustomRequests
 The list of all custom requests.
 ```csharp
-public List<Request> CustomRequests { get; private set; }
+public List<Request> CustomRequests { get; }
 ```
 Type: System.Collection.Generic.List<[Modules.Request](./Modules.Request)>
 
@@ -51,12 +51,15 @@ Type: System.Boolean
 <br><br><br>
 
 # Methods
-## ReloadRequests()
-Reloads default and custom requests.
+## ReloadRequests(bool)
+Loads default and custom requests or reloads custom requests.
 ```csharp
-public static bool ReloadRequests()
+public static bool ReloadRequests(bool onCommand)
 ```
 Type: System.Boolean
+|  Parameter    |   Description     									|
+|:-------------:|:-----------------										|
+| onCommand		| Whether it was called from the reload command or not.	|
 
 ___
 ## HasGame(ulong)
