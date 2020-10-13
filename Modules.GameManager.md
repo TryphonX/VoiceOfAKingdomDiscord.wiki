@@ -91,15 +91,15 @@ ___
 Returns the next month's embed ready to be sent.
 ```csharp
 public static Embed GetNewMonthEmbed(Game game,
-            Game.KingdomStatsClass kingdomStatsChanges = null,
-            Game.PersonalStatsClass personalStatsChanges = null)
+            KingdomStatsClass kingdomStatsChanges = null,
+            PersonalStatsClass personalStatsChanges = null)
 ```
 Type: Discord.Embed
 |  Parameter    		|   Description     								|
 |:-------------:		|:------------------								|
 | game					| The [Game](./Modules.Game) you want the embed for.	|
-| kingdomStatsChanges	| The [Game.KingdomStatsClass](./Modules.Game.KingdomStatsClass) of the previous [Request](./Modules.Request). |
-| personalStatsChanges	| The [Game.PersonalStatsClass](./Modules.Game.PersonalStatsClass) of the previous [Request](./Modules.Request). |
+| kingdomStatsChanges	| The [KingdomStatsClass](./Modules.KingdomStatsClass) of the previous [Request](./Modules.Request). |
+| personalStatsChanges	| The [PersonalStatsClass](./Modules.PersonalStatsClass) of the previous [Request](./Modules.Request). |
 
 ___
 ## ResolveRequest(Game, bool)

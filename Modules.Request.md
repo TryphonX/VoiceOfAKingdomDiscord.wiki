@@ -2,7 +2,7 @@ The class that has all the information about the requests in the game.
 
 #### Table of Contents
 * [**Constructors**](#constructors)
-	* [Request(string, Modules.Person, Game.KingdomStatsClass, Game.KingdomStatsClass, Game.PersonalStatsClass, Game.PersonalStatsClass)](#requeststring-person-kingdomstatsclass-kingdomstatsclass-personalstatsclass-personalstatsclass)
+	* [Request(string, Modules.Person, KingdomStatsClass, KingdomStatsClass, PersonalStatsClass, PersonalStatsClass)](#requeststring-person-kingdomstatsclass-kingdomstatsclass-personalstatsclass-personalstatsclass)
 * [**Properties**](#properties)
 	* [Question](#question)
 	* [Person](#person)
@@ -17,20 +17,20 @@ The class that has all the information about the requests in the game.
 ## Request(string, Person, KingdomStatsClass, KingdomStatsClass, PersonalStatsClass, PersonalStatsClass)
 ```csharp
 public Request(string question, Person person,
-            Game.KingdomStatsClass kingdomStatsOnAccept,
-            Game.PersonalStatsClass personalStatsOnAccept,
-            Game.KingdomStatsClass kingdomStatsOnReject,
-            Game.PersonalStatsClass personalStatsOnReject,
+            KingdomStatsClass kingdomStatsOnAccept,
+            PersonalStatsClass personalStatsOnAccept,
+            KingdomStatsClass kingdomStatsOnReject,
+            PersonalStatsClass personalStatsOnReject,
             string responseOnAccepted,
             string responseOnRejected)
 ```
 | Parameter				| Description													|
 |:---------:			|:-----------													|
 | question				| The question the player sees when they receive the request.	|
-| kingdomStatsOnAccept	| The [KingdomStatsClass](./Modules.Game.KingdomStatsClass) to be incremented if the request is accepted.		|
-| personalStatsOnAccept	| The [PersonalStatsClass](./Modules.Game.PersonalStatsClass) to be incremented if the request is accepted.		|
-| kingdomStatsOnReject	| The [KingdomStatsClass](./Modules.Game.KingdomStatsClass) to be incremented if the request is rejected.	|
-| personalStatsOnReject	| The [PersonalStatsClass](./Modules.Game.PersonalStatsClass) to be incremented if the request is rejected.	|
+| kingdomStatsOnAccept	| The [KingdomStatsClass](./Modules.KingdomStatsClass) to be incremented if the request is accepted.		|
+| personalStatsOnAccept	| The [PersonalStatsClass](./Modules.PersonalStatsClass) to be incremented if the request is accepted.		|
+| kingdomStatsOnReject	| The [KingdomStatsClass](./Modules.KingdomStatsClass) to be incremented if the request is rejected.	|
+| personalStatsOnReject	| The [PersonalStatsClass](./Modules.PersonalStatsClass) to be incremented if the request is rejected.	|
 | responseOnAccepted	| The response the player sees when they accept the request.	|
 | responseOnRejected	| The response the player sees when they reject the request.	|
 <br><br><br>
@@ -53,35 +53,35 @@ Type: [Modules.Person](./Modules.Person)
 
 ___
 ## KingdomStatsOnAccept
-The [KingdomStatsClass](./Modules.Game.KingdomStatsClass) to be incremented if the request is accepted.
+The [KingdomStatsClass](./Modules.KingdomStatsClass) to be incremented if the request is accepted.
 ```csharp
 public KingdomStatsClass KingdomStatsOnAccept { get; }
 ```
-Type: [Modules.Game.KingdomStatsClass](./Modules.Game.KingdomStatsClass)
+Type: [Modules.KingdomStatsClass](./Modules.KingdomStatsClass)
 
 ___
 ## KingdomStatsOnReject
-The [KingdomStatsClass](./Modules.Game.KingdomStatsClass) to be incremented if the request is rejected.
+The [KingdomStatsClass](./Modules.KingdomStatsClass) to be incremented if the request is rejected.
 ```csharp
 public KingdomStatsClass KingdomStatsOnReject { get; }
 ```
-Type: [Modules.Game.KingdomStatsClass](./Modules.Game.KingdomStatsClass)
+Type: [Modules.KingdomStatsClass](./Modules.KingdomStatsClass)
 
 ___
 ## PersonalStatsOnAccept
-The [PersonalStatsClass](./Modules.Game.PersonalStatsClass) to be incremented if the request is accepted.
+The [PersonalStatsClass](./Modules.PersonalStatsClass) to be incremented if the request is accepted.
 ```csharp
 public PersonalStatsClass PersonalStatsAccept { get; }
 ```
-Type: [Modules.Game.PersonalStatsClass](./Modules.Game.PersonalStatsClass)
+Type: [Modules.PersonalStatsClass](./Modules.PersonalStatsClass)
 
 ___
 ## PersonalStatsOnReject
-The [PersonalStatsClass](./Modules.Game.PersonalStatsClass) to be incremented if the request is rejected.
+The [PersonalStatsClass](./Modules.PersonalStatsClass) to be incremented if the request is rejected.
 ```csharp
 public PersonalStatsClass PersonalStatsReject { get; }
 ```
-Type: [Modules.Game.PersonalStatsClass](./Modules.Game.PersonalStatsClass)
+Type: [Modules.PersonalStatsClass](./Modules.PersonalStatsClass)
 
 ___
 ## ResponseOnAccepted

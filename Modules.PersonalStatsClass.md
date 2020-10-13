@@ -62,4 +62,4 @@ Adds up two PersonalStatsClass instances' stats.
 ```csharp
 public static PersonalStatsClass operator +(PersonalStatsClass personalStats, PersonalStatsClass incPersonalStats)
 ```
-Type: [Game.PersonalStatsClass](./Modules.Game.PersonalStatsClass)
+Type: [Modules.PersonalStatsClass](./Modules.PersonalStatsClass)

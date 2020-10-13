@@ -62,7 +62,7 @@ The stats of the kingdom.
 ```csharp
 public KingdomStatsClass KingdomStats { get; set; }
 ```
-Type: [Modules.Game.KingdomStatsClass](./Modules.Game.KingdomStatsClass)
+Type: [Modules.KingdomStatsClass](./Modules.KingdomStatsClass)
 
 ___
 ## PersonalStats
@@ -70,7 +70,7 @@ The player's personal stats.
 ```csharp
 public PersonalStatsClass PersonalStats { get; set; }
 ```
-Type: [Modules.Game.PersonalStatsClass](./Modules.Game.PersonalStatsClass)
+Type: [Modules.PersonalStatsClass](./Modules.PersonalStatsClass)
 
 ___
 ## CurrentRequest
