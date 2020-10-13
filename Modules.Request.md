@@ -33,6 +33,7 @@ public Request(string question, Person person,
 | personalStatsOnReject	| The [PersonalStatsClass](./Modules.PersonalStatsClass) to be incremented if the request is rejected.	|
 | responseOnAccepted	| The response the player sees when they accept the request.	|
 | responseOnRejected	| The response the player sees when they reject the request.	|
+
 <br><br><br>
 
 # Properties
