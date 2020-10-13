@@ -1,27 +1,20 @@
 The class that manages all the games and their actions.
 
 #### Table of Contents
-* [**Constructors**](#constructors)
-	* [GameManager()](#gamemanager)
 * [**Properties**](#properties)
 	* [Games](#games)
-	* [Requests](#requests)
+	* [DefaultRequests](#defaultrequests)
+	* [CustomRequests](#customrequests)
+	* [HasCustomRequests](#hascustomrequests)
 * [**Methods**](#methods)
+	* [ReloadRequests()](#reloadrequests)
 	* [HasGame(ulong)](#hasgameulong)
 	* [TryGetGame(ulong, out Game)](#trygetgameulong-outgame)
 	* [SendEndGameMsg(Game)](#sendendgamemsggame)
 	* [EndGame(Game)](#endgamegame)
 	* [GetNewMonthEmbed(Game, KingdomStatsClass, PersonalStatsClass)](#getnewmonthembedgame-kingdomstatsclass-personalstatsclass)
 	* [ResolveRequest(Game, bool)](#resolverequestgame-bool)
-	* [GetRandomRequest()](#getrandomrequest)
-
-# Constructors
-## GameManager()
-```csharp
-public GameManager()
-```
-
-<br><br><br>
+	* [GetRandomRequest(Request.Source)](#getrandomrequestrequestsource)
 
 # Properties
 ## Games
@@ -32,16 +25,40 @@ public List<Game> Games { get; }
 Type: System.Collection.Generic.List<[Modules.Game](./Modules.Game)>
 
 ___
-## Requests
-The list of all possible requests.
+## DefaultRequests
+The list of all default requests.
 ```csharp
-public List<Request> Requests { get; }
+public List<Request> DefaultRequests { get; private set; }
 ```
 Type: System.Collection.Generic.List<[Modules.Request](./Modules.Request)>
+
+___
+## CustomRequests
+The list of all custom requests.
+```csharp
+public List<Request> CustomRequests { get; private set; }
+```
+Type: System.Collection.Generic.List<[Modules.Request](./Modules.Request)>
+
+___
+## HasCustomRequests
+Returns whether the GameManager has loaded any custom requests or not.
+```csharp
+public bool HasCustomRequests { get; }
+```
+Type: System.Boolean
 
 <br><br><br>
 
 # Methods
+## ReloadRequests()
+Reloads default and custom requests.
+```csharp
+public static bool ReloadRequests()
+```
+Type: System.Boolean
+
+___
 ## HasGame(ulong)
 Searches through the games for a game with this user as the player.
 ```csharp
@@ -71,8 +88,8 @@ Sends an Embed informing the user the game has ended to the game's channel.
 public static void SendEndGameMsg(Game game)
 ```
 Type: void
-|  Parameter    |   Description     						|
-|:-------------:|:------------------						|
+|  Parameter    |   Description     										|
+|:-------------:|:------------------										|
 | game			| The [Game](./Modules.Game) you're sending the mesage for.	|
 
 ___
@@ -84,7 +101,7 @@ public static bool EndGame(Game game)
 Type: System.Boolean
 |  Parameter    |   Description     								|
 |:-------------:|:------------------								|
-| game			| The [Game](./Modules.Game) you want to end.	|
+| game			| The [Game](./Modules.Game) you want to end.		|
 
 ___
 ## GetNewMonthEmbed(Game, KingdomStatsClass, PersonalStatsClass)
@@ -95,8 +112,8 @@ public static Embed GetNewMonthEmbed(Game game,
             PersonalStatsClass personalStatsChanges = null)
 ```
 Type: Discord.Embed
-|  Parameter    		|   Description     								|
-|:-------------:		|:------------------								|
+|  Parameter    		|   Description     									|
+|:-------------:		|:------------------									|
 | game					| The [Game](./Modules.Game) you want the embed for.	|
 | kingdomStatsChanges	| The [KingdomStatsClass](./Modules.KingdomStatsClass) of the previous [Request](./Modules.Request). |
 | personalStatsChanges	| The [PersonalStatsClass](./Modules.PersonalStatsClass) of the previous [Request](./Modules.Request). |
@@ -108,15 +125,18 @@ Resolves the Request and then either ends the game or proceeds to the next reque
 public static void ResolveRequest(Game game, bool accepted)
 ```
 Type: void
-|  Parameter    |   Description     										|
-|:-------------:|:------------------										|
+|  Parameter    |   Description     											|
+|:-------------:|:------------------											|
 | game			| The [Game](./Modules.Game) that needs its request resolved.	|
-| accepted		| Whether the player accepted their last request or not.	|
+| accepted		| Whether the player accepted their last request or not.		|
 
 ___
-## GetRandomRequest()
-Returns a random request from the [Requests](#requests) property
+## GetRandomRequest(Request.Source)
+Returns a random request.
 ```csharp
-public static Request GetRandomRequest()
+public static Request GetRandomRequest(Request.Source source)
 ```
 Type: [Modules.Request](./Modules.Request)
+|  Parameter    |   Description     											|
+|:-------------:|:------------------											|
+| source		| The [Request.Source](./Modules.Request#source) from which the request will be drawn. |
