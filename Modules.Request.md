@@ -12,6 +12,8 @@ The class that has all the information about the requests in the game.
 	* [PersonalStatsOnReject](#personalstatsonreject)
 	* [ResponseOnAccepted](#responseonaccepted)
 	* [ResponseOnRejected](#responseonrejected)
+* [**Enums**](#enums)
+	* [Source](#source)
 
 # Constructors
 ## Request(string, Person, KingdomStatsClass, KingdomStatsClass, PersonalStatsClass, PersonalStatsClass)
@@ -101,3 +103,14 @@ public string ResponseOnRejected { get; }
 Type: System.String
 
 <br><br><br>
+
+# Enums
+## Source
+The 3 possible request sources.
+```csharp
+public enum Source
+{
+	Default,
+	Custom,
+	Mixed
+}

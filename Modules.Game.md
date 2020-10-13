@@ -1,6 +1,6 @@
 #### Table of Contents
 * [**Constructors**](#constructors)
-	* [Game(ulong, CommandHandler)](#gameulong-commandhandler)
+	* [Game(CommandHandler, Request.Source)](#gamecommandhandler-requestsource)
 * [**Properties**](#properties)
 	* [PlayerID](#playerid)
 	* [ChannelID](#channelid)
@@ -9,17 +9,18 @@
 	* [KingdomStats](#kingdomstats)
 	* [PersonalStats](#personalstats)
 	* [CurrentRequest](#currentrequest)
+	* [RequestSource](#requestsource)
 	* [isDead](#isdead)
 
 # Constructors
-## Game(ulong, CommandHandler)
+## Game(CommandHandler, Request.Source)
 ```csharp
-public Game(ulong userID, CommandHandler cmdHandler)
+public Game(CommandHandler cmdHandler, Request.Source requestSource)
 ```
 |  Parameter	|   Description     |
 |:-------------:|:------------------|
-| userID		| The id of the player starting the game. |
 | cmdHandler	| The [CommandHandler](./Modules.CommandHandler) that was used when calling the start command.|
+| requestSource	| The [Request.Source](./Modules.Request#source) to be used in the game.|
 
 <br><br><br>
 
@@ -78,7 +79,15 @@ The active request of the game.
 ```csharp
 public Request CurrentRequest { get; set; }
 ```
-Type: [Request](./Request)
+Type: [Request](./Modules.Request)
+
+___
+## RequestSource
+The source of the game's requests.
+```csharp
+public Request.Source RequestSource { get; }
+```
+Type: [Request.Source](./Modules.Request#source)
 
 ___
 ## IsDead

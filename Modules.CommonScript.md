@@ -3,9 +3,10 @@
 	* [UnicodeAccept](#unicodeaccept)
 	* [UnicodeReject](#unicodereject)
 	* [Version](#version)
-	* [Msg](#msg)
+	* [Author](#author)
 	* [Collaborators](#collaborators)
 	* [MonthsWith31Days](#monthsWith31Days)
+	* [Rng](#rng)
 	* [EmptyEmbedField](#emptyembedfield)
 * [**Methods**](#methods)
 	* [Log(string)](#logstring)
@@ -31,6 +32,54 @@ Returns ⛔.
 public static string UnicodeReject { get; }
 ```
 Type: System.String
+
+___
+## Version
+Returns the app's version.
+```csharp
+public static string Version { get; }
+```
+Type: System.String
+
+___
+## Author
+Returns the app's author.
+```csharp
+public static string Author { get; }
+```
+Type: System.String
+
+___
+## Collaborators
+Returns a list of the project's collaborators.
+```csharp
+public static string[] Collaborators { get; }
+```
+Type: System.String[]
+
+___
+## MonthsWith31Days
+Returns an array of months with 31 days.
+```csharp
+public static int[] MonthsWith31Days { get; }
+```
+Type: System.Int32[]
+
+___
+## Rng
+Returns a pseudo-random number generator.
+```csharp
+public static Random Rng { get; }
+```
+Type: System.Random
+
+___
+## EmptyEmbedField
+Returns an empty Discord embed field. Useful for formatting.
+```csharp
+public static EmbedFieldBuilder EmptyEmbedField { get; }
+```
+Type: Discord.EmbedFieldBuilder
 
 <br><br><br>
 
