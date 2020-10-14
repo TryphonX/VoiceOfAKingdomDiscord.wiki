@@ -52,14 +52,15 @@ Type: System.Boolean
 
 # Methods
 ## ReloadRequests(bool)
-Loads default and custom requests or reloads custom requests.
+Loads default and custom requests or reloads custom requests. Returns if it was successful
+or not.
 ```csharp
-public static bool ReloadRequests(bool onCommand)
+public static bool ReloadRequests(bool calledFromCommand)
 ```
 Type: System.Boolean
-|  Parameter    |   Description     									|
-|:-------------:|:-----------------										|
-| onCommand		| Whether it was called from the reload command or not.	|
+|  Parameter    		|   Description     									|
+|:-------------:		|:-----------------										|
+| calledFromCommand		| Whether it was called from the reload command or not.	|
 
 ___
 ## HasGame(ulong)

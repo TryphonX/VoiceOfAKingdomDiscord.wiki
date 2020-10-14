@@ -50,8 +50,7 @@ Type: System.DateTime
 
 ___
 ## MonthsInControl
-The amount of months that has passed since the start of the game.<br>
->Note: This property will always show 1 month more than the months that actually _passed_. When you are in your first month in control, 0 months have passed, but the value of this property will be 1.
+The amount of months that has passed since the start of the game.
 ```csharp
 public int MonthsInControl { get; set; }
 ```
