@@ -6,6 +6,8 @@
 	* [ChannelID](#channelid)
 	* [Date](#date)
 	* [MonthsInControl](#monthsincontrol)
+	* [BirthDate](#birthdate)
+	* [Age](#age)
 	* [KingdomStats](#kingdomstats)
 	* [PersonalStats](#personalstats)
 	* [CurrentRequest](#currentrequest)
@@ -55,6 +57,22 @@ The amount of months that has passed since the start of the game.
 public int MonthsInControl { get; set; }
 ```
 Type: System.Int32
+
+___
+## BirthDate
+The player's in-game birthdate. Used to calculate age.
+```csharp
+public DateTime BirthDate { get; }
+```
+Type: System.DateTime
+
+___
+## Age
+The player's age.
+```csharp
+public short Age { get; set; }
+```
+Type: System.Int16
 
 ___
 ## KingdomStats

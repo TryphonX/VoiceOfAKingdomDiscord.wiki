@@ -12,9 +12,10 @@ The class that manages all the games and their actions.
 	* [TryGetGame(ulong, out Game)](#trygetgameulong-outgame)
 	* [SendEndGameMsg(Game)](#sendendgamemsggame)
 	* [EndGame(Game)](#endgamegame)
-	* [GetNewMonthEmbed(Game, KingdomStatsClass, PersonalStatsClass)](#getnewmonthembedgame-kingdomstatsclass-personalstatsclass)
+	* [GetNewRequestEmbed(Game, KingdomStatsClass, PersonalStatsClass)](#getnewrequestembedgame-kingdomstatsclass-personalstatsclass)
 	* [ResolveRequest(Game, bool)](#resolverequestgame-bool)
 	* [GetRandomRequest(Request.Source)](#getrandomrequestrequestsource)
+	* [UpdateAge(Game)](#updateagegame)
 
 # Properties
 ## Games
@@ -108,8 +109,8 @@ Type: System.Boolean
 | game			| The [Game](./Modules.Game) you want to end.		|
 
 ___
-## GetNewMonthEmbed(Game, KingdomStatsClass, PersonalStatsClass)
-Returns the next month's embed ready to be sent.
+## GetNewRequestEmbed(Game, KingdomStatsClass, PersonalStatsClass)
+Returns the new request's embed.
 ```csharp
 public static Embed GetNewMonthEmbed(Game game,
             KingdomStatsClass kingdomStatsChanges = null,
@@ -144,3 +145,14 @@ Type: [Modules.Request](./Modules.Request)
 |  Parameter    |   Description     											|
 |:-------------:|:------------------											|
 | source		| The [Request.Source](./Modules.Request#source) from which the request will be drawn. |
+
+___
+## UpdateAge(Game)
+Updates the player's age.
+```csharp
+public static void UpdateAge(Game game)
+```
+Type: void
+|  Parameter	|   Description     													|
+|:-------------:|:------------------													|
+| game			| The [Game](./Modules.Game) of the player whose age is being updated.	|
