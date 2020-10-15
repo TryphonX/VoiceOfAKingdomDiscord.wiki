@@ -1,7 +1,7 @@
 #### Table of Contents
 * [**Constructors**](#constructors)
-	* [PersonalStatsClass()](#personalstatsclass)
-	* [PersonalStatsClass(short, short)](#personalstatsclassshort-short)
+	* [PersonalStats()](#personalstats)
+	* [PersonalStats(short, short)](#personalstatsshort-short)
 * [**Properties**](#properties)
 	* [Happiness](#happiness)
 	* [Charisma](#charisma)
@@ -11,17 +11,17 @@
 	* [operator +](#operator+)
 
 # Constructors
-## PersonalStatsClass()
-Creates a PersonalStatsClass instance with random property values.
+## PersonalStats()
+Creates a PersonalStats instance with random property values.
 ```csharp
-public PersonalStatsClass()
+public PersonalStats()
 ```
 
 ___
-## PersonalStatsClass(short, short)
-Creates a PersonalStatsClass instance with specific values.
+## PersonalStats(short, short)
+Creates a PersonalStats instance with specific values.
 ```csharp
-public PersonalStatsClass(short happiness = 0, short charisma = 0)
+public PersonalStats(short happiness = 0, short charisma = 0)
 ```
 | Parameter	| Description					|
 |:---------:|:--------------				|
@@ -56,20 +56,20 @@ Type: System.short
 ## IncValues(short, short)
 Increments the values of its instance accordingly.
 ```csharp
-public void IncValues(short incHappiness = 0, short incCharisma = 0)
+public void IncValues(short happiness = 0, short charisma = 0)
 ```
 Type: void
 | Parameter		| Description						|
 |:---------:	|:--------------					|
-| incHappiness	| The happiness to be added.		|
-| incCharisma	| The charisma skill to be added.	|
+| happiness		| The happiness to be added.		|
+| charisma		| The charisma skill to be added.	|
 
 <br><br><br>
 
 # Overloads
 ## operator +
-Adds up two PersonalStatsClass instances' stats. 
+Adds up two PersonalStats instances' stats. 
 ```csharp
-public static PersonalStatsClass operator +(PersonalStatsClass personalStats, PersonalStatsClass incPersonalStats)
+public static PersonalStats operator +(PersonalStats personalStats, PersonalStats incPersonalStats)
 ```
-Type: [Modules.PersonalStatsClass](./Modules.PersonalStatsClass)
+Type: [Modules.PersonalStats](./Modules.PersonalStats)

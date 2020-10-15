@@ -12,7 +12,7 @@ The class that manages all the games and their actions.
 	* [TryGetGame(ulong, out Game)](#trygetgameulong-outgame)
 	* [SendEndGameMsg(Game)](#sendendgamemsggame)
 	* [EndGame(Game)](#endgamegame)
-	* [GetNewRequestEmbed(Game, KingdomStatsClass, PersonalStatsClass)](#getnewrequestembedgame-kingdomstatsclass-personalstatsclass)
+	* [GetNewRequestEmbed(Game, KingdomStats, PersonalStats)](#getnewrequestembedgame-KingdomStats-PersonalStats)
 	* [ResolveRequest(Game, bool)](#resolverequestgame-bool)
 	* [GetRandomRequest(Request.Source)](#getrandomrequestrequestsource)
 	* [UpdateAge(Game)](#updateagegame)
@@ -109,19 +109,19 @@ Type: System.Boolean
 | game			| The [Game](./Modules.Game) you want to end.		|
 
 ___
-## GetNewRequestEmbed(Game, KingdomStatsClass, PersonalStatsClass)
+## GetNewRequestEmbed(Game, KingdomStats, PersonalStats)
 Returns the new request's embed.
 ```csharp
 public static Embed GetNewMonthEmbed(Game game,
-            KingdomStatsClass kingdomStatsChanges = null,
-            PersonalStatsClass personalStatsChanges = null)
+            KingdomStats kingdomStatsChanges = null,
+            PersonalStats personalStatsChanges = null)
 ```
 Type: Discord.Embed
 |  Parameter    		|   Description     									|
 |:-------------:		|:------------------									|
 | game					| The [Game](./Modules.Game) you want the embed for.	|
-| kingdomStatsChanges	| The [KingdomStatsClass](./Modules.KingdomStatsClass) of the previous [Request](./Modules.Request). |
-| personalStatsChanges	| The [PersonalStatsClass](./Modules.PersonalStatsClass) of the previous [Request](./Modules.Request). |
+| kingdomStatsChanges	| The [KingdomStats](./Modules.KingdomStats) of the previous [Request](./Modules.Request). |
+| personalStatsChanges	| The [PersonalStats](./Modules.PersonalStats) of the previous [Request](./Modules.Request). |
 
 ___
 ## ResolveRequest(Game, bool)

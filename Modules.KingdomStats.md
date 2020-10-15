@@ -1,7 +1,7 @@
 #### Table of Contents
 * [**Constructors**](#constructors)
-	* [KingdomStatsClass()](#kingdomstatsclass)
-	* [KingdomStatsClass(short, short, short, short)](#kingdomstatsclassshort-short-short-short)
+	* [KingdomStats()](#kingdomstats)
+	* [KingdomStats(short, short, short, short)](#kingdomstatsshort-short-short-short)
 * [**Properties**](#properties)
 	* [Folks](#folks)
 	* [Military](#military)
@@ -9,22 +9,22 @@
 	* [Wealth](#wealth)
 * [**Methods**](#methods)
 	* [InvertReputations()](#invertreputations)
-	* [IncValues(short, short, short, short)](#incvaluesshort-short-short-short)
+	* [Inc(short, short, short, short)](#incshort-short-short-short)
 * [**Overloads**](#overloads)
 	* [operator +](#operator+)
 
 # Constructors
-## KingdomStatsClass()
-Creates a KingdomStatsClass instance with random property values.
+## KingdomStats()
+Creates a KingdomStats instance with random property values.
 ```csharp
-public KingdomStatsClass()
+public KingdomStats()
 ```
 
 ___
-## KingdomStatsClass(short, short, short, short)
-Creates a KingdomStatsClass instance with specific values.
+## KingdomStats(short, short, short, short)
+Creates a KingdomStats instance with specific values.
 ```csharp
-public KingdomStatsClass(short folks = 0, short nobles = 0, short military = 0, short wealth = 0)
+public KingdomStats(short folks = 0, short nobles = 0, short military = 0, short wealth = 0)
 ```
 | Parameter	| Description									|
 |:---------:|:--------------								|
@@ -86,25 +86,25 @@ public void InvertReputations()
 Type: void
 
 ___
-## IncValues(short, short, short, short)
+## Inc(short, short, short, short)
 Increments the values of its instance accordingly.
 ```csharp
-public void IncValues(short incFolks = 0, short incNobles = 0, short incMilitary = 0, short incWealth = 0)
+public void Inc(short folks = 0, short nobles = 0, short military = 0, short wealth = 0)
 ```
 Type: void
 | Parameter		| Description									|
 |:---------:	|:--------------								|
-| incFolks		| The reputation to be added to the folks.		|
-| incNobles		| The reputation to be added to the military.	|
-| incMilitary	| The reputation to be added to the nobles.		|
-| incWealth		| The wealth to be added.						|
+| folks			| The reputation to be added to the folks.		|
+| nobles		| The reputation to be added to the military.	|
+| military		| The reputation to be added to the nobles.		|
+| wealth		| The wealth to be added.						|
 
 <br><br><br>
 
 # Overloads
 ## operator +
-Adds up two KingdomStatsClass instances' stats. 
+Adds up two KingdomStats instances' stats. 
 ```csharp
-public static KingdomStatsClass operator +(KingdomStatsClass kingdomStats, KingdomStatsClass incKingdomStats)
+public static KingdomStats operator +(KingdomStats kingdomStats, KingdomStats incKingdomStats)
 ```
-Type: [Modules.KingdomStatsClass](./Modules.KingdomStatsClass)
+Type: [Modules.KingdomStats](./Modules.KingdomStats)

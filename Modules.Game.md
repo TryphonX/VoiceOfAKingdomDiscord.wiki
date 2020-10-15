@@ -12,7 +12,9 @@
 	* [PersonalStats](#personalstats)
 	* [CurrentRequest](#currentrequest)
 	* [RequestSource](#requestsource)
-	* [isDead](#isdead)
+	* [IsDead](#isdead)
+	* [IsCaptured](#iscaptured)
+	* [MonthsCaptured](#monthscaptured)
 
 # Constructors
 ## Game(CommandHandler, Request.Source)
@@ -78,17 +80,17 @@ ___
 ## KingdomStats
 The stats of the kingdom.
 ```csharp
-public KingdomStatsClass KingdomStats { get; set; }
+public KingdomStats KingdomStats { get; set; }
 ```
-Type: [Modules.KingdomStatsClass](./Modules.KingdomStatsClass)
+Type: [Modules.KingdomStats](./Modules.KingdomStats)
 
 ___
 ## PersonalStats
 The player's personal stats.
 ```csharp
-public PersonalStatsClass PersonalStats { get; set; }
+public PersonalStats PersonalStats { get; set; }
 ```
-Type: [Modules.PersonalStatsClass](./Modules.PersonalStatsClass)
+Type: [Modules.PersonalStats](./Modules.PersonalStats)
 
 ___
 ## CurrentRequest
@@ -113,3 +115,19 @@ Whether the player is dead or not. Useful for identifying finished (but, not yet
 public bool IsDead { get; set; }
 ```
 Type: System.Boolean
+
+___
+## IsCaptured
+Whether the player is captured or not.
+```csharp
+public bool IsCaptured { get; set; }
+```
+Type: System.Boolean
+
+___
+## MonthsCaptured
+The amount of months that has passed since being imprisoned.
+```csharp
+public int MonthsCaptured { get; set; }
+```
+Type: System.Int32
