@@ -7,6 +7,8 @@
 	* [Charisma](#charisma)
 * [**Methods**](#methods)
 	* [IncValues(short, short)](#incvaluesshort-short)
+	* [ToString()](#tostring)
+	* [Parse(string)](#parsestring)
 * [**Overloads**](#overloads)
 	* [operator +](#operator+)
 
@@ -63,6 +65,25 @@ Type: void
 |:---------:	|:--------------					|
 | happiness		| The happiness to be added.		|
 | charisma		| The charisma skill to be added.	|
+
+___
+## ToString()
+Returns a string of the object's values.
+```csharp
+public override string ToString()
+```
+Type: System.String
+
+___
+## Parse(string)
+Parses a string into a PersonalStats object.
+```csharp
+public static PersonalStats Parse(string s)
+```
+Type: [Modules.PersonalStats](./Modules.PersonalStats)
+| Parameter		| Description				|
+|:---------:	|:--------------			|
+| s				| The string to parse.		|
 
 <br><br><br>
 

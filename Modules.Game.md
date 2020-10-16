@@ -15,6 +15,8 @@
 	* [IsDead](#isdead)
 	* [IsCaptured](#iscaptured)
 	* [MonthsCaptured](#monthscaptured)
+* [**Methods**](#methods)
+	* [Parse(XmlElement, CommandHandler)](#parsexmlelement-commandhandler)
 
 # Constructors
 ## Game(CommandHandler, Request.Source)
@@ -131,3 +133,16 @@ The amount of months that has passed since being imprisoned.
 public int MonthsCaptured { get; set; }
 ```
 Type: System.Int32
+
+# Methods
+## Parse(XmlElement, CommandHandler)
+Parses an XmlElement into a Game, then sends a message to inform the user the game loaded.
+```csharp
+public static Parse(XmlElement element, CommandHandler cmdHandler)
+```
+Type: [Modules.Game](./Modules.Game)
+
+|  Parameter    |   Description     													|
+|:-------------:|:-----------------														|
+| element		| The xml element that has all the values needed to create a new game.	|
+| cmdHandler 	| The [CommandHandler](./Modules.CommandHandler) used to call the load command. |

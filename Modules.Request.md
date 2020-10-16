@@ -2,7 +2,7 @@ The class that has all the information about the requests in the game.
 
 #### Table of Contents
 * [**Constructors**](#constructors)
-	* [Request(string, Modules.Person, KingdomStats, KingdomStats, PersonalStats, PersonalStats)](#requeststring-person-KingdomStats-KingdomStats-PersonalStats-PersonalStats)
+	* [Request(string, Person, KingdomStats, KingdomStats, PersonalStats, PersonalStats, int, Source)](#requeststring-person-kingdomStats-kingdomStats-personalStats-personalStats-int-source)
 * [**Properties**](#properties)
 	* [Question](#question)
 	* [Person](#person)
@@ -12,11 +12,16 @@ The class that has all the information about the requests in the game.
 	* [PersonalStatsOnReject](#personalstatsonreject)
 	* [ResponseOnAccepted](#responseonaccepted)
 	* [ResponseOnRejected](#responseonrejected)
+	* [Src](#src)
+	* [Index](#index)
+* [**Methods**](#methods)
+	* [ToString()](#tostring)
+	* [Parse(string)](#parsestring)
 * [**Enums**](#enums)
 	* [Source](#source)
 
 # Constructors
-## Request(string, Person, KingdomStats, KingdomStats, PersonalStats, PersonalStats)
+## Request(string, Person, KingdomStats, KingdomStats, PersonalStats, PersonalStats, int, Source)
 ```csharp
 public Request(string question, Person person,
             KingdomStats kingdomStatsOnAccept,
@@ -24,7 +29,9 @@ public Request(string question, Person person,
             KingdomStats kingdomStatsOnReject,
             PersonalStats personalStatsOnReject,
             string responseOnAccepted,
-            string responseOnRejected)
+            string responseOnRejected,
+			int index,
+			Source source)
 ```
 | Parameter				| Description													|
 |:---------:			|:-----------													|
@@ -35,6 +42,8 @@ public Request(string question, Person person,
 | personalStatsOnReject	| The [PersonalStats](./Modules.PersonalStats) to be incremented if the request is rejected.	|
 | responseOnAccepted	| The response the player sees when they accept the request.	|
 | responseOnRejected	| The response the player sees when they reject the request.	|
+| index					| The request's index in the [GameManager](./Modules.GameManager)'s list.				|
+| source				| The request's source.											|
 
 <br><br><br>
 
@@ -48,7 +57,7 @@ Type: System.String
 
 ___
 ## Person
-Returns the []Person](./Modules.Person) making the request.
+Returns the [Person](./Modules.Person) making the request.
 ```csharp
 public Person Person { get; }
 ```
@@ -101,6 +110,43 @@ The response the player sees when they reject the request.
 public string ResponseOnRejected { get; }
 ```
 Type: System.String
+
+___
+## Src
+The request's source.
+```csharp
+public Source Src { get; }
+```
+Type: [Modules.Request.Source](#source)
+
+___
+## Index
+The request's index in the [GameManager](./Modules.GameManager)'s list.
+```csharp
+public int Index { get; }
+```
+Type: System.Int32
+
+<br><br><br>
+
+# Methods
+## ToString()
+Returns a string of the object's values.
+```csharp
+public override string ToString()
+```
+Type: System.String
+
+___
+## Parse(string)
+Parses a string into a Request object.
+```csharp
+public static Request Parse(string s)
+```
+Type: [Modules.Request](./Modules.Request)
+| Parameter		| Description				|
+|:---------:	|:--------------			|
+| s				| The string to parse.		|
 
 <br><br><br>
 

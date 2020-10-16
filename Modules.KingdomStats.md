@@ -10,6 +10,8 @@
 * [**Methods**](#methods)
 	* [InvertReputations()](#invertreputations)
 	* [Inc(short, short, short, short)](#incshort-short-short-short)
+	* [ToString()](#tostring)
+	* [Parse(string)](#parsestring)
 * [**Overloads**](#overloads)
 	* [operator +](#operator+)
 
@@ -98,6 +100,25 @@ Type: void
 | nobles		| The reputation to be added to the military.	|
 | military		| The reputation to be added to the nobles.		|
 | wealth		| The wealth to be added.						|
+
+___
+## ToString()
+Returns a string of the object's values.
+```csharp
+public override string ToString()
+```
+Type: System.String
+
+___
+## Parse(string)
+Parses a string into a KingdomStats object.
+```csharp
+public static KingdomStats Parse(string s)
+```
+Type: [Modules.KingdomStats](./Modules.KingdomStats)
+| Parameter		| Description				|
+|:---------:	|:--------------			|
+| s				| The string to parse.		|
 
 <br><br><br>
 

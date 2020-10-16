@@ -16,6 +16,8 @@ The class that manages all the games and their actions.
 	* [ResolveRequest(Game, bool)](#resolverequestgame-bool)
 	* [GetRandomRequest(Request.Source)](#getrandomrequestrequestsource)
 	* [UpdateAge(Game)](#updateagegame)
+	* [Save(Game)](#savegame)
+	* [Load(CommandHandler)](#loadcommandhandler)
 
 # Properties
 ## Games
@@ -156,3 +158,25 @@ Type: void
 |  Parameter	|   Description     													|
 |:-------------:|:------------------													|
 | game			| The [Game](./Modules.Game) of the player whose age is being updated.	|
+
+___
+## Save(Game)
+Saves the game. Returns if it was successful.
+```csharp
+public static bool Save(Game game)
+```
+Type: System.Boolean
+|  Parameter	|   Description     					|
+|:-------------:|:------------------					|
+| game			| The [Game](./Modules.Game) to save.	|
+
+___
+## Load(CommandHandler)
+Loads a game.
+```csharp
+public static bool Load(CommandHandler cmdHandler)
+```
+Type: void
+|  Parameter	|   Description     					|
+|:-------------:|:------------------					|
+| cmdHandler	| The [CommandHandler](./Modules.CommandHandler) used to call the load command.	|
