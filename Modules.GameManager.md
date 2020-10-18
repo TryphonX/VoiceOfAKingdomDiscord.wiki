@@ -18,6 +18,7 @@ The class that manages all the games and their actions.
 	* [UpdateAge(Game)](#updateagegame)
 	* [Save(Game)](#savegame)
 	* [Load(CommandHandler)](#loadcommandhandler)
+	* [DiscardSave(ulong)](#discardsaveulong)
 
 # Properties
 ## Games
@@ -180,3 +181,14 @@ Type: void
 |  Parameter	|   Description     					|
 |:-------------:|:------------------					|
 | cmdHandler	| The [CommandHandler](./Modules.CommandHandler) used to call the load command.	|
+
+___
+## DiscardSave(ulong)
+Discards the user's save file, if they have one.
+```csharp
+public static bool DiscardSave(ulong userID)
+```
+Type: void
+|  Parameter	|   Description     									|
+|:-------------:|:------------------									|
+| userID		| The ID of the user whose save file you're deleting.	|

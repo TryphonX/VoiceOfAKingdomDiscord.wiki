@@ -16,6 +16,7 @@
 	* [GetRandomDate()](#getrandomdate)
 	* [RoundToX(int, int)](#roundtoxint-int)
 	* [Check0To100Range(short)](#check0to100rangeshort)
+	* [GetRandomPercentage()](#getrandompercentage)
 
 # Properties
 ## UnicodeAccept
@@ -158,3 +159,11 @@ Type: System.Int16
 |  Parameter    |   Description     |
 |:-------------:|:-----------------|
 | stat    | The number to check for its range |
+
+___
+## GetRandomPercentage()
+Returns a random number from 0 to 99.
+```csharp
+public static short GetRandomPercentage()
+```
+Type: System.Int16
